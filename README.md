@@ -150,8 +150,8 @@ By integrating satellite data (NASA FIRMS, ESA Copernicus) with financial feeds 
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/SRINJOY59/Convolve_MAS.git
-cd Convolve_MAS
+git clone https://github.com/debosmitaroy1729/climate-risk-intelligence-platform.git
+cd climate-risk-intelligence-platform
 ```
 
 ### Backend (Brain)
